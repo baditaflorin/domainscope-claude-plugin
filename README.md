@@ -6,9 +6,11 @@ country's market is structured. This plugin connects Claude to the DomainScope s
 
 ## What you get
 
-- **A connector** to the DomainScope server (`https://domainscope.scrapetheworld.org/mcp?profile=directory`) with 10 read-only tools:
-  name-to-domain lookup, domain profile, company signals, AI catalog, AI readiness, MCP server search, and country-level market
-  structure (market index, dimensions, concentration and country context).
+- **A connector** to the DomainScope server (`https://domainscope.scrapetheworld.org/mcp?profile=directory`) with 15 read-only tools:
+  name-to-domain lookup, domain profile, company signals, AI catalog, AI readiness, MCP server search, country-level market
+  structure (market index, dimensions, concentration and country context), and finding and counting domains by filter (a filter
+  catalogue, the values of a filter, an industry-code lookup, find domains and count domains). Without an account a search returns at
+  most 100 domains; counts are open for every filter, and groups under 10 domains read "fewer than 10".
 - **Skills:** `company-research`, `market-lookup`, `ai-readiness-check` and `bigger-lists`.
 
 ## Try it
@@ -17,6 +19,8 @@ country's market is structured. This plugin connects Claude to the DomainScope s
 - "Does shopify.com publish an AI catalog or an MCP server?"
 - "How concentrated are the industries in Poland?"
 - "Find domains that host MCP servers."
+- "How many finance domains in Poland run on Cloudflare?"
+- "Find finance domains in Romania, with their industry codes."
 - "Which domain is eMAG, and how AI-ready is its site?"
 - "What is the governance and digital context of Romania?"
 
