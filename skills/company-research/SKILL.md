@@ -7,7 +7,7 @@ description: "Research a company from its website with DomainScope: find its dom
 
 Use the DomainScope tools to build a short, honest profile of a company from its website.
 
-1. **Get the domain right first.** The profile tools take a domain such as `stripe.com`. If the user gave only a company or brand name,
+1. **Get the domain right first.** The profile tools take a bare domain name (the site's address without a scheme or a path). If the user gave only a company or brand name,
    use the identify tool (`domainscope_identify_domain`, parameter `query`). It returns the best match with a confidence (high, medium
    or low), the evidence and other candidates. Name matching only: it does not find a company from a description of what it does.
    - High confidence: say which domain you are using and go on.
