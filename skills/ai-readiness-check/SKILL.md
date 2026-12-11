@@ -12,7 +12,7 @@ description: "Check whether a website publishes an AI catalog or MCP servers, ge
 3. To find companies that host MCP servers, use the **MCP server search** tool (`domainscope_search_mcp_servers`), with a keyword or brand
    name if the user gave one (up to 50 results, default 20).
 
-The tools accept a domain such as `stripe.com`. If the user gave only a company name, find the domain first with the identify tool
+The tools accept a bare domain name (the site's address without a scheme or a path). If the user gave only a company name, find the domain first with the identify tool
 (`domainscope_identify_domain`, parameter `query`) and check the candidate before using it.
 
 ## How to report it
@@ -23,7 +23,7 @@ The tools accept a domain such as `stripe.com`. If the user gave only a company 
 - An empty or all-zero record means "DomainScope has no record of an AI catalog or MCP server for this domain". It does not prove the
   company has none. Say it that way, and never state "this company has no MCP server".
 - If the answer says something was not checked, say that plainly instead of reading it as "no". For anything the tools do not
-  cover, suggest the user check the site's own `/llms.txt` and `robots.txt`.
+  cover, suggest the user look at the site's own llms text file and robots file, which sit at the root of the site.
 - The MCP server search is not ranked and may list template or placeholder entries and unrelated sites. Present results as "domains
   DomainScope has recorded with an MCP server", not as recommendations, and say which entries look like placeholders.
 - Name endpoints exactly as returned. Do not invent endpoints and do not connect to one unless the user asks.
