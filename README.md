@@ -1,8 +1,24 @@
-# DomainScope for Claude
+# DomainScope for Claude and Codex
 
 Research a company from its website. DomainScope is a catalog of company websites with the signals people ask about when they
 research a business or a market: what a site is about, basic company signals, whether it publishes an AI catalog or MCP server, and how a
-country's market is structured. This plugin connects Claude to the DomainScope server and adds four skills that tell Claude how to use it well.
+country's market is structured. This plugin connects Claude or OpenAI Codex to the DomainScope server and adds four skills that tell Claude how to use it well.
+
+## Install
+
+The server needs no account. Pick your client:
+
+| Client | How |
+| --- | --- |
+| Claude (claude.ai, desktop, mobile) | Settings > Connectors > Browse connectors, search **DomainScope**, Connect. |
+| Claude Code, plugin (connector + skills) | `/plugin marketplace add baditaflorin/domainscope-claude-plugin`, then `/plugin install domainscope@domainscope` |
+| Claude Code, connector only | `claude mcp add --transport http domainscope "https://domainscope.scrapetheworld.org/mcp?profile=directory"` |
+| Codex (CLI and app), plugin (connector + skills) | `codex plugin marketplace add baditaflorin/domainscope-claude-plugin`, then `codex plugin add domainscope@domainscope` |
+| Codex, connector only | `codex mcp add domainscope --url "https://domainscope.scrapetheworld.org/mcp?profile=directory"` |
+| Any other MCP client | Streamable HTTP endpoint `https://domainscope.scrapetheworld.org/mcp?profile=directory` |
+
+Codex offers a browser sign-in to DomainScope when the server is added. It is optional: every tool works without it, and signing in
+only raises your allowance (a DomainScope account is needed for that).
 
 ## What you get
 
@@ -26,7 +42,7 @@ country's market is structured. This plugin connects Claude to the DomainScope s
 
 ## Data handling
 
-- No account and no sign-in. The connector is read-only: it never changes anything.
+- No account and no sign-in needed (Codex offers an optional sign-in, see Install). The connector is read-only: it never changes anything.
 - The only thing sent is the domain, company name or search text you ask about, over HTTPS to the DomainScope server above. Nothing else
   is sent anywhere, and the plugin runs no code on your machine: it holds a connector entry and skill text only.
 - DomainScope keeps the text of a public search or lookup (what you searched for, the domain or company you looked up and any filters you chose) for a

@@ -1,0 +1,14 @@
+{
+  "name": "domainscope",
+  "owner": {
+    "name": "DomainScope",
+    "url": "https://domainscope.scrapetheworld.org"
+  },
+  "plugins": [
+    {
+      "name": "domainscope",
+      "source": "./",
+      "description": "DomainScope connector (15 read-only tools) and four research skills: company profiles, AI readiness, domain search and counts, country market structure."
+    }
+  ]
+}

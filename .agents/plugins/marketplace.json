@@ -1,0 +1,20 @@
+{
+  "name": "domainscope",
+  "interface": {
+    "displayName": "DomainScope"
+  },
+  "plugins": [
+    {
+      "name": "domainscope",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Research"
+    }
+  ]
+}

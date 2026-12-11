@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "domainscope": {
+      "url": "https://domainscope.scrapetheworld.org/mcp?profile=directory"
+    }
+  }
+}

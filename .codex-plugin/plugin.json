@@ -1,0 +1,33 @@
+{
+  "name": "domainscope",
+  "version": "1.1.0",
+  "description": "Research a company from its website: what its site is about, company signals, AI catalog and AI readiness, MCP servers, finding and counting domains by filter, and country-level market structure, from a catalog of over 24 million domains.",
+  "author": {
+    "name": "DomainScope",
+    "url": "https://domainscope.scrapetheworld.org"
+  },
+  "homepage": "https://domainscope.scrapetheworld.org/mcp-directory",
+  "repository": "https://github.com/baditaflorin/domainscope-claude-plugin",
+  "license": "MIT",
+  "keywords": ["company-research", "domains", "market-research", "sales-research", "ai-catalog", "mcp-servers"],
+  "mcpServers": "./.codex-mcp.json",
+  "skills": "./skills",
+  "interface": {
+    "displayName": "DomainScope",
+    "shortDescription": "Company and market research from 24M+ domains",
+    "longDescription": "Look up a company's website profile, AI readiness and signals, and find or count domains by almost any filter (country, industry, industry code, hosting). 15 read-only tools; no account needed.",
+    "developerName": "DomainScope",
+    "category": "Research",
+    "capabilities": [],
+    "logo": "./icon.png",
+    "composerIcon": "./icon.png",
+    "defaultPrompt": [
+      "What is stripe.com, and what company signals does DomainScope have for it?",
+      "How many Shopify stores in Germany are served through Cloudflare?"
+    ],
+    "websiteURL": "https://domainscope.scrapetheworld.org",
+    "privacyPolicyURL": "https://domainscope.scrapetheworld.org/privacy-policy",
+    "termsOfServiceURL": "https://domainscope.scrapetheworld.org/terms",
+    "supportURL": "https://domainscope.scrapetheworld.org/contact"
+  }
+}
