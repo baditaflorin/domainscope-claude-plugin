@@ -2,7 +2,7 @@
 
 Research a company from its website. DomainScope is a catalog of company websites with the signals people ask about when they
 research a business or a market: what a site is about, basic company signals, whether it publishes an AI catalog or MCP server, and how a
-country's market is structured. This plugin connects Claude to the DomainScope server and adds four skills that tell Claude how to use it well.
+country's market is structured. This plugin connects Claude to the DomainScope server and adds five skills that tell Claude how to use it well.
 
 ## What you get
 
@@ -11,7 +11,7 @@ country's market is structured. This plugin connects Claude to the DomainScope s
   structure (market index, dimensions, concentration and country context), and finding and counting domains by filter (a filter
   catalogue, the values of a filter, an industry-code lookup, find domains and count domains). Without an account a search returns at
   most 100 domains; counts are open for every filter, and groups under 10 domains read "fewer than 10".
-- **Skills:** `company-research`, `market-lookup`, `ai-readiness-check` and `bigger-lists`.
+- **Skills:** `company-research`, `market-lookup`, `ai-readiness-check`, `find-and-count` and `bigger-lists`.
 
 ## Try it
 
